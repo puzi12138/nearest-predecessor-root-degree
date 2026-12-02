@@ -7,8 +7,7 @@
 令整数线上各点的到达时刻 $`(T_j)_{j\in\mathbb{Z}}`$ 独立且均匀分布于 $`(0,1)`$。每个点连接到离它最近的先到点，等距时取左边的点。记 $`D`$ 为原点在所得无向图中的度数。存在常数 $`B\gt 0`$ 和 $`0\lt \theta\lt \sqrt{2}-1`$，使得当整数 $`m\to\infty`$ 时，
 
 ```math
-\mathbb{P}(D=1+m)=B(\sqrt{2}-1)^m+O(\theta^m).
-\tag{1}
+\mathbb{P}(D=1+m)=B(\sqrt{2}-1)^m+O(\theta^m).\qquad (1)
 ```
 
 这证明了 Xiaoyao Huang 的猜想 4.11 在 $`K=1`$ 时成立，原点度数的点概率以 $`\rho=\sqrt{2}-1`$ 为几何衰减率。第 5 节给出常数 $`B`$ 的极限表示。[Huang，定义 1.7](https://arxiv.org/html/2611.29929v1#S1.Thmtheorem7) · [Huang，猜想 4.11](https://arxiv.org/html/2611.29929v1#S4.Thmtheorem11)
@@ -27,8 +26,7 @@
 
 ```math
 (n-1)P_{d,n}(z)=\sum_{j=1}^{n-1}P_{d,j}(z)
- +(z-1)\sum_{1\le j\le \lfloor(n-d)/2\rfloor}P_{d,j}(z).
-\tag{2}
+ +(z-1)\sum_{1\le j\le \lfloor(n-d)/2\rfloor}P_{d,j}(z).\qquad (2)
 ```
 
 每当原点收到一个子点，剩余间隙的长度至多为先前的一半。故 $`\deg P_{d,n}\le\lfloor\log_2 n\rfloor`$。特别地，这些多项式在任何紧的 $`z`$ 集合上至多随 $`n`$ 作多项式增长。
@@ -44,16 +42,14 @@ G_d(q,z)=(1-q)\sum_{n\ge1}P_{d,n}(z)q^{n-1},\qquad 0\le q\lt 1.
 这是给定 $`T_0=t`$ 时单侧子点数的生成函数。对每个这样的 $`q`$，它是 $`z`$ 的整函数。左右半轴在给定 $`t`$ 后独立，因此总子点数 $`D-1`$ 的生成函数起初在 $`|z|\le1`$ 满足
 
 ```math
-M(z)=\mathbb{E}[z^{D-1}]=\int_0^1 G_0(q,z)G_1(q,z)\,dq.
-\tag{3}
+M(z)=\mathbb{E}[z^{D-1}]=\int_0^1 G_0(q,z)G_1(q,z)\,dq.\qquad (3)
 ```
 
 将 (2) 的相邻两式相减，可得 $`n(P_{d,n+1}-P_{d,n})`$ 仅在 $`n=2j+d-1`$（$`j\ge1`$）时才可能非零，此时等于 $`(z-1)P_{d,j}`$。这对 $`n=1`$ 也成立。乘 $`q^{n-1}`$ 求和给出
 
 ```math
 \partial_qG_d(q,z)=\frac{(z-1)q^d}{1-q^2}\,G_d(q^2,z),
-\qquad G_d(0,z)=1.
-\tag{4}
+\qquad G_d(0,z)=1.\qquad (4)
 ```
 
 间隙 $`n=2`$ 只有一个中点，右侧给 $`P_{0,2}=z`$，左侧给 $`P_{1,2}=1`$。再将 (4) 对 $`z`$ 求导并取 $`z=1`$，两侧条件均值之和是 $`\int_0^q(1+s)/(1-s^2)\,ds=-\log(1-q)=-\log t`$，对 $`t`$ 积分并计入原点的父点，得到 $`\mathbb{E} D=1+\int_0^1(-\log t)\,dt=2`$。
@@ -69,15 +65,13 @@ y_d(x,z)=G_d(e^{-e^{-x}},z),\quad a(z)=(z-1)/2.
 
 ```math
 y'_d(x,z)=a(z)k_d(e^{-x})y_d(x-L,z),\qquad
-k_d(s)=\frac{s e^{-ds}}{\sinh s}.
-\tag{5}
+k_d(s)=\frac{s e^{-ds}}{\sinh s}.\qquad (5)
 ```
 
 式 (5) 以及下文中 $`y_d`$ 和 $`g`$ 上的撇号均表示对 $`x`$ 求导。对 $`s\gt 0`$，有 $`0\lt k_d(s)\le1`$，且 $`k_d(s)=1+O(s)`$ 在 $`s\downarrow0`$ 成立。由变量替换，(3) 的积分权重变成
 
 ```math
-dq=e^{-x}e^{-e^{-x}}\,dx.
-\tag{6}
+dq=e^{-x}e^{-e^{-x}}\,dx.\qquad (6)
 ```
 
 ## 3. 为什么只有一个临界点
@@ -93,8 +87,7 @@ dq=e^{-x}e^{-e^{-x}}\,dx.
 若 $`\Re p\gt -1`$ 且 $`\Delta_z(p)=0`$，则
 
 ```math
-1=z\int_0^{1/2}u^p\,du+\int_{1/2}^1 u^p\,du.
-\tag{7}
+1=z\int_0^{1/2}u^p\,du+\int_{1/2}^1 u^p\,du.\qquad (7)
 ```
 
 事实上右端为 $`\big[1+(z-1)2^{-p-1}\big]/(1+p)`$。若 $`|z|\le R`$ 且 $`\Re p\ge1/2`$，(7) 右端的模至多为
@@ -110,8 +103,7 @@ R\int_0^{1/2}u^{1/2}\,du+\int_{1/2}^1u^{1/2}\,du=1.
 ```math
 z=1+2\lambda\,2^\lambda,\qquad
 \lambda(R)=\tfrac{1}{2},\qquad
-\lambda'(R)=\frac{1}{\sqrt{2}(2+\log 2)}.
-\tag{8}
+\lambda'(R)=\frac{1}{\sqrt{2}(2+\log 2)}.\qquad (8)
 ```
 
 以下使用两种局部结论。对任意 $`|z_0|\le R,\ z_0\ne R`$，可取 $`z_0`$ 的一个小邻域及 $`0\lt c\lt 1/2`$，使其中所有 $`z`$ 的全部特征根均在 $`\Re p\lt c`$。对 $`z_0=R`$，可取邻域及 $`0\lt c\lt 1/2`$，使 $`\Re p\ge c`$ 中只有 $`\lambda(z)`$，且 $`\Re\lambda(z)\gt c`$。理由是对有界 $`z`$，所有 $`\Re p\ge1/4`$ 的根均满足 $`|p|\le |a(z)|2^{-1/4}`$。它们处于同一紧集，对固定 $`z_0`$ 又是孤立零点。因此可先在 $`z_0`$ 选出空隙，再由紧性和简单根的局部唯一性把空隙保持到一个邻域。
@@ -121,11 +113,11 @@ z=1+2\lambda\,2^\lambda,\qquad
 下面从 (5) 证明，在第 3 节各邻域内，当 $`x\ge0`$ 时局部一致地有
 
 ```math
-\begin{aligned}
-y_d(x,z)&=O(e^{cx}) &&(z_0\ne R),\\
-y_d(x,z)&=A_d(z)e^{\lambda(z)x}+O(e^{cx}) &&(z_0=R),
-\end{aligned}
-\tag{9}
+y_d(x,z)=O(e^{cx}) \qquad (z_0\ne R),
+```
+
+```math
+y_d(x,z)=A_d(z)e^{\lambda(z)x}+O(e^{cx}) \qquad (z_0=R),\qquad (9)
 ```
 
 其中 $`A_d`$ 解析，$`A_d(R)\gt 0`$。为简化记号，固定方向 $`d`$ 后将 $`y_d`$ 写成 $`y`$。
@@ -141,19 +133,18 @@ g(x,z)=a(z)\big(k_d(e^{-x})-1\big)y(x-L,z).
 由于 $`k_d(s)`$ 在 $`s=0`$ 解析，$`k_d(e^{-x})-1`$ 和它的 $`x`$ 导数均为 $`O(e^{-x})`$。故 $`g`$ 和 $`g'`$ 均为 $`O(e^{-x/4})`$。对 $`\Re p\gt 3/4`$ 作拉普拉斯变换，可得
 
 ```math
-\begin{aligned}
-Y(p,z)&=\int_0^\infty e^{-px}y(x,z)\,dx=\frac{H(p,z)}{\Delta_z(p)},\\
-H(p,z)&=y(0,z)+a(z)\int_0^L e^{-pu}y(u-L,z)\,du
-              +\int_0^\infty e^{-pu}g(u,z)\,du .
-\end{aligned}
-\tag{10}
+Y(p,z)=\int_0^\infty e^{-px}y(x,z)\,dx=\frac{H(p,z)}{\Delta_z(p)},
+```
+
+```math
+H(p,z)=y(0,z)+a(z)\int_0^L e^{-pu}y(u-L,z)\,du
+              +\int_0^\infty e^{-pu}g(u,z)\,du .\qquad (10)
 ```
 
 历史区间 $`[-L,0]`$ 的贡献已包含在第一个积分内。$`H`$ 在 $`\Re p\gt -1/4`$ 关于 $`p,z`$ 局部联合解析。在任意固定竖带 $`c\le\Re p\le2`$ 内，分别对两个积分分部积分得 $`H=y(0,z)+O(1/|\Im p|)`$。又有 $`\Delta_z(p)=p+O(1)`$，于是当 $`|\Im p|\to\infty`$ 时
 
 ```math
-\frac{H(p,z)}{\Delta_z(p)}-\frac{y(0,z)}{p+1}=O(|\Im p|^{-2})
-\tag{11}
+\frac{H(p,z)}{\Delta_z(p)}-\frac{y(0,z)}{p+1}=O(|\Im p|^{-2})\qquad (11)
 ```
 
 在该竖带一致成立。
@@ -161,8 +152,7 @@ H(p,z)&=y(0,z)+a(z)\int_0^L e^{-pu}y(u-L,z)\,du
 将 $`y(x,z)-y(0,z)e^{-x}`$ 的拉普拉斯反演直线由 $`\Re p=2`$ 移至 $`\Re p=c`$。(11) 保证新直线上的积分绝对收敛且为 $`O(e^{cx})`$，也使矩形的两条水平边趋于零。在第 3 节所选邻域的较小闭邻域上，新直线的有界高度部分与分母的零点一致分离。移线在 $`R`$ 附近只经过一个简单根，其他邻域不经过根。加回 $`y(0,z)e^{-x}`$ 后即得 (9)，其中
 
 ```math
-A_d(z)=\frac{H(\lambda(z),z)}{1+L\lambda(z)} .
-\tag{12}
+A_d(z)=\frac{H(\lambda(z),z)}{1+L\lambda(z)} .\qquad (12)
 ```
 
 式中 $`H`$ 取相应方向的数据。这一步也可直接由傅里叶反演得到。在原直线上将 $`e^{-2x}(y(x,z)-y(0,z)e^{-x})`$ 于 $`x\lt 0`$ 延拓为零，这是连续可积函数，其傅里叶变换由 (11) 可积。
@@ -170,8 +160,7 @@ A_d(z)=\frac{H(\lambda(z),z)}{1+L\lambda(z)} .
 **主项不消失。** 令 $`z=R`$，在 (9) 中选 $`c\lt b\lt 1/2`$。因 $`a(R)=\tfrac{1}{2} 2^{1/2}\gt b2^b`$ 且 $`k_d(e^{-x})\to1`$，存在 $`X`$ 使 $`a(R)k_d(e^{-x})\ge b2^b`$ 对 $`x\ge X`$ 成立。取 $`\eta\gt 0`$ 足够小，使 $`v(x)=\eta e^{bx}\le y(x,R)`$ 在 $`[X-L,X]`$ 成立。这是可能的，因为 $`y`$ 在该紧区间连续且严格为正。现有 $`v'(x)\le a(R)k_d(e^{-x})v(x-L)`$。逐段在长度 $`L`$ 的区间上积分比较，得到 $`y(x,R)\ge\eta e^{bx}`$ 对一切 $`x\ge X`$ 成立。式 (9) 遂排除了 $`A_d(R)=0`$，且
 
 ```math
-A_d(R)=\lim_{x\to\infty}e^{-x/2}y_d(x,R)\gt 0.
-\tag{13}
+A_d(R)=\lim_{x\to\infty}e^{-x/2}y_d(x,R)\gt 0.\qquad (13)
 ```
 
 ## 5. 根时刻混合与逐点取系数
@@ -189,8 +178,7 @@ O(e^{(2\Re\lambda-2)x}).
 它们在稍小邻域内一致可积。当 $`|z|\lt R`$ 时，第 3 节保证 $`\Re\lambda\lt 1/2`$，被减去的项在正半轴上的积分显式可算。由此在 $`R`$ 邻域内得到亚纯延伸
 
 ```math
-M(z)=\frac{A_0(z)A_1(z)}{1-2\lambda(z)}+J(z),
-\tag{14}
+M(z)=\frac{A_0(z)A_1(z)}{1-2\lambda(z)}+J(z),\qquad (14)
 ```
 
 其中 $`J`$ 解析。两种延伸在重叠处相容。当另一邻域的所有根的实部都小于该邻域所取的 $`c\lt 1/2`$ 时，$`\Re\lambda\lt 1/2`$，故两边都等于 (3) 的同一收敛积分。
@@ -199,8 +187,7 @@ M(z)=\frac{A_0(z)A_1(z)}{1-2\lambda(z)}+J(z),
 
 ```math
 B=\frac{A_0(R)A_1(R)}{2R\lambda'(R)}
-  =\frac{2+\log 2}{\sqrt{2}(1+\sqrt{2})}A_0(R)A_1(R)\gt 0.
-\tag{15}
+  =\frac{2+\log 2}{\sqrt{2}(1+\sqrt{2})}A_0(R)A_1(R)\gt 0.\qquad (15)
 ```
 
 若希望直接用条件分布表示这两个常数，因 $`1-e^{-s}\sim s`$，(13) 等价于 $`A_d(R)=\lim_{t\downarrow0}t^{1/2}G_d(1-t,R)`$。其中每个 $`G_d`$ 由 (2) 的有限间隙递推及其几何平均唯一确定。
